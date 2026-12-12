@@ -1,6 +1,6 @@
 # 🛡️ Amiibo Generator Pro
 
-[![Platform: Web](https://img.shields.io/badge/Platform-Web-blue.svg)](https://little-night-wolf.github.io/amiibo-generator/)
+[![Platform: Web](https://img.shields.io/badge/Platform-Web-blue.svg)](https://n1ght-w01f.github.io/amiibo-generator/)
 
 **Amiibo Generator Pro** is a high-performance web tool designed to generate binary files (.bin) compatible with NFC figure emulators and management tools. It creates 100% exact, blank, vanilla NTAG215 raw dumps perfectly mirroring an unmodified physical chip.
 
