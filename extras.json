@@ -16,6 +16,40 @@
 			},
       "type": "Band",
       "customGroup": "Recolor"
+    },
+	{
+      "amiiboSeries": "Legend Of Zelda",
+      "character": "Link",
+      "gameSeries": "The Legend of Zelda",
+      "head": "01000000",
+      "tail": "04FD0902",
+      "image": "extra-images/young-link.png",
+      "name": "Young Link",
+      "release": {
+				"au": null,
+				"eu": null,
+				"jp": null,
+				"na": null
+			},
+      "type": "Figure",
+      "customGroup": "Leaked"
+    },
+	{
+      "amiiboSeries": "Legend Of Zelda",
+      "character": "Zelda",
+      "gameSeries": "The Legend of Zelda",
+      "head": "01010000",
+      "tail": "04FF0902",
+      "image": "extra-images/young-zelda.png",
+      "name": "Young Zelda",
+      "release": {
+				"au": null,
+				"eu": null,
+				"jp": null,
+				"na": null
+			},
+      "type": "Figure",
+      "customGroup": "Leaked"
     }
   ]
 }
